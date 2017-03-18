@@ -5,6 +5,8 @@ The following commands select MMFS as the current filesystem:
 * *DISK
 * *DISC
 
+Any of these can be used.
+
 # DFS Compatible Commands
 
 The following commands work as per Acorn DFS 2.x:

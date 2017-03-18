@@ -53,10 +53,10 @@ A list of the commands can be displayed by entering *HELP DUTILS on the command 
 
 ## Parameters
 
-<drive> Drive number (0 to 3)
-<dno> Disk number (0 to a maximum of 511 dependent on the MMB image size)
-<dsp> Disk specification, i.e. disk title (not case sensitive)
-<adsp> Ambiguous disk specification, i.e. disk title terminated with optional wildcard “*”
+- `<drive>` Drive number (0 to 3)
+- `<dno>` Disk number (0 to a maximum of 511 dependent on the MMB image size)
+- `<dsp>` Disk specification, i.e. disk title (not case sensitive)
+- `<adsp>` Ambiguous disk specification, i.e. disk title terminated with optional wildcard “*”
 
 Parameters in brackets are optional, and “/” indicates “either/or”.
 

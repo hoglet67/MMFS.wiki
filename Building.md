@@ -20,14 +20,14 @@ The following "User Port" versions are created:
 | Name | Machine | ROM/RAM | Interface | User Port Type | Base Address |
 | - | - | - | - | - | - |
 | U/EMMFS   | Electron | ROM | Original | EUP | &FCB0 |
-| U/EMMFSDB | Electron | ROM + debug  | Original | EUP | &FCB0 |
+| U/EMMFSDB | Electron | ROM+Debug  | Original | EUP | &FCB0 |
 | U/ESWMMFS | Electron | S/W RAM | Original | EUP  | &FCB0 |
 | U/MAMMFS  | Master | ROM | Original | Normal  | &FE60 |
 | U/MAMMFS2 | Master | ROM | Original | Modem hdr | &FE80 |
 | U/MAMMFS3 | Master | ROM | Original | Ethernet hdr | &FEA0 |
 | U/MAMMFST | Master | ROM | TurboMMC | Normal | &FE60 |
 | U/MMFS    | Model B | ROM | Original | Normal | &FE60 | 
-| U/MMFSDBG | Model B | ROM + debug | Original | Normal | &FE60 |
+| U/MMFSDBG | Model B | ROM+Debug | Original | Normal | &FE60 |
 | U/MMFST   | Model B | ROM  | TurboMMC | Normal | &FE60 |
 | U/SWMMFS  | Model B | S/W RAM | Original | Normal | &FE60 |
 | U/SWMMFST | Model B | S/W RAM | TurboMMC | Normal | &FE60 |
@@ -37,11 +37,11 @@ The following "Memory Mapped" versions are created:
 | Name | Machine | ROM/RAM | Interface | Base Address |
 | - | - | - | - | - |
 | M/EMMFS   | Electron | ROM | Memory mapped | &FE18 |
-| M/EMMFSDB | Electron | ROM + debug | Memory mapped | &FE18 |
+| M/EMMFSDB | Electron | ROM+Debug | Memory mapped | &FE18 |
 | M/ESWMMFS | Electron | S/W RAM | Memory mapped |  &FE18 |
 | M/MAMMFS  | Master | ROM | Memory mapped | &FE18 |
 | M/MMFS    | Model B | ROM | Memory mapped |  &FE18 | 
-| M/MMFSDBG | Model B | ROM + debug | Memory mapped |  &FE18 |
+| M/MMFSDBG | Model B | ROM+Debug | Memory mapped |  &FE18 |
 | M/SWMMFS  | Model B | S/W RAM | Memory mapped | &FE18 |
 
 The following "Electron Plus One Printer Port" versions are created:

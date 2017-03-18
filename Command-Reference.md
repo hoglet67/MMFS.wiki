@@ -41,6 +41,10 @@ The following commands work as per Acorn DFS 2.x Utilities:
 
 See http://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_DiscSystemUGI2.pdf
 
+Note: In the Master build of MMFS, the UTILS commands are actually provided by the MOS rather than MMFS.
+
+Note: In the Model B Sideways RAM build of MMFS, the ROMS command is omitted due to space constraints.
+
 # DUTILS Commands
 
 The DUTILS commands replicate manual tasks such as inserting a disk into a drive.

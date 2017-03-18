@@ -29,7 +29,7 @@ MMFS supports multiple machines:
 - Master 128 (and Master Compact)
 - Electron
 
-MMFS support ROM and Sideways RAM:
+MMFS supports both ROM and Sideways RAM:
 - ROM (PAGE=&1900 on Model B and Electron, PAGE=&E00 on Master 128)
 - Sideways RAM (PAGE=&E00 on Model B and Electron)
 

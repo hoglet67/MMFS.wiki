@@ -20,14 +20,14 @@ The following "User Port" versions are created:
 | Name | Machine | ROM/RAM | Interface | User Port Type | Base Address |
 | - | - | - | - | - | - |
 | U/EMMFS   | Electron | ROM | Original | EUP user port | &FCB0 |
-| U/EMMFSDB | Electron | ROM with debug output | Original | EUP user port | &FCB0 |
+| U/EMMFSDB | Electron | ROM with debug  | Original | EUP user port | &FCB0 |
 | U/ESWMMFS | Electron | Sideways RAM | Original | EUP user port | &FCB0 |
 | U/MAMMFS  | Master | ROM | Original | Normal user port | &FE60 |
 | U/MAMMFS2 | Master | ROM | Original | 6522 on the Modem port header | &FE80 |
 | U/MAMMFS3 | Master | ROM | Original | 6522 on the Ethernet port header  | &FEA0 |
 | U/MAMMFST | Master | ROM | TurboMMC | Normal user port | &FE60 |
 | U/MMFS    | Model B | ROM | Original | Normal user port  | &FE60 | 
-| U/MMFSDBG | Model B | ROM with debug output | Original | Normal user port | &FE60 |
+| U/MMFSDBG | Model B | ROM with debug | Original | Normal user port | &FE60 |
 | U/MMFST   | Model B | ROM  | TurboMMC | Normal user port | &FE60 |
 | U/SWMMFS  | Model B | Sideways RAM | Original | Normal user port | &FE60 |
 | U/SWMMFST | Model B | Sideways RAM | TurboMMC | Normal user port | &FE60 |

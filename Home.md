@@ -12,5 +12,28 @@ MMFS has the following features:
 - it preserves the current drive on BREAK
 - it is under active development
 
+MMFS supports multiple machines:
+- Model B
+- Master 128 (and Master Compact)
+- Electron
+
+MMFS support ROM and Sideways RAM:
+- ROM (PAGE=&1900 on Model B and Electron, PAGE=&E00 on Master 128)
+- Sideways RAM (PAGE=&E00 on Model B and Electron)
+
+MMFS supports multiple SD card interface boards:
+- Original SD card interface
+- TurboMMC card interface
+
+MMFS supports multiple ways of connecting to the machine:
+- Normal User Port (&FE60)
+- Additional User Port on the Master 128 modem connector (&FE80)
+- Additional User Port on the Master 128 econet connector (&FEA0)
+- Electron User Port (&FCB0)
+- Electron Printer Port (&FC71/&FC72)
+- Memory mapped SPI interface (&FE18)
+
+For more details on finding the release appropriate to you, refer to the [[Release Structure]] page.
+
 If you have any issues with MMFS, then please report them in the development thread on Stardot:
 - [MMFS Development and Support](http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=10621)

@@ -13,7 +13,7 @@ The build/ hierarchy looks like:
 The supported interface types are:
 - U - User Port connected interface (most people will use this)
 - M - Memory Mapped SPI interface (used only in the BeebEm emulator)
-- E - Electron Plus One Printer Port connected interface
+- E - Electron Plus One Printer Port connected interface (experimental)
 
 The following "User Port" versions are created:
 

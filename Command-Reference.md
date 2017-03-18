@@ -134,47 +134,71 @@ Example:
 3: 499 Monaco P
 ```
 
-### DLOCK
 
-`DLOCK <dno>/<dsp>`
+To protect (lock) the disk:
+*DOP P (<drive num>)
 
-Locks a disk so that it is read-only.
+To unprotect (unlock) the disk:
+*DOP U (<drive num>)
+
+To KIll the disk:
+*DOP K (<drive num>)
+
+To Restore the disk:
+*DOP R (<drive num>)
+
+To create a New blank disk:
+*DOP N (<drive num>)
+
+
+
+### DOP P
+
+`DOP P (<drive>)`
+
+Protects (locks) the disk in a drive so that it is read-only.
+
+If the drive number is omitted, the current drive is used.
 
 Example:
 ```
-*DLOCK REVS
+*DOP P 0
 ```
 
 ### DOP U
 
-`DOP U <dno>/<dsp>`
+`DOP U (<drive>)`
 
-Unlocks a disk so that it can be written to.
+Unprotects (unlocks) the disk in a drive so that it can be written to.
+
+If the drive number is omitted, the current drive is used.
 
 Example:
 ```
-*DOP U “My Data”
+*DOP U 0
 ```
 
-### DKILL
+### DOP K
 
-`DKILL <dno>`
+`DOP K (<drive>)`
 
-Marks a disk as unformatted.
+Marks a disk in a drive as unformatted.
 
 *ENABLE is required before this command can be used, and the user is asked for confirmation.
 
+If the drive number is omitted, the current drive is used.
+
 Example:
 ```
- *ENABLE
-*DKILL 483
-Kill 483 Junk Disk P : Y
+*ENABLE
+*DKILL 0
+Kill 0 Junk Disk P : Y
 ```
 NB: This command does not change any data on the disk “surface” and can be undone using *DRESTORE.
 
 ### DRESTORE
 
-`DRESTORE <dno>`
+`DRESTORE <drive>`
 
 Marks a previously unformatted disk as formatted.
 

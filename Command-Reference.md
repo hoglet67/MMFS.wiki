@@ -220,7 +220,7 @@ Disc not formatted
 >*CAT
 ADFS (498)
 Drive 0           Option 0 (off)
-Dir. :0.$         Lib :3.$
+Dir. :0.$         Lib. :3.$
 
     IDE              IDE2
     ORIG             SD
@@ -231,14 +231,26 @@ Dir. :0.$         Lib :3.$
 
 Syntax: `DOP N (<drive>)`
 
-Finds the first unformatted disk, formats it and places it in specified drive.
+Finds the first unformatted disk and places it in specified drive.
+
+Note, the disk must then be formatted in the usual way.
 
 Example:
 
 ```
 >*DOP N
 Disk 253 in drive :0
->
+>*CAT
+
+Disc not formatted
+>*FORM 80 0
+Go (Y/N) ? Y
+Formatting drive 0 track 4F
+>*CAT
+ (253)
+Drive 0           Option 0 (off)
+Dir. :0.$         Lib. :3.$
+
 ```
 
 ### DRECAT

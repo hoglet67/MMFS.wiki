@@ -23,8 +23,8 @@ The following "User Port" versions are created:
 | U/EMMFSDB | Electron | ROM with debug  | Original | EUP | &FCB0 |
 | U/ESWMMFS | Electron | Sideways RAM | Original | EUP  | &FCB0 |
 | U/MAMMFS  | Master | ROM | Original | Normal  | &FE60 |
-| U/MAMMFS2 | Master | ROM | Original | 6522 on Modem header | &FE80 |
-| U/MAMMFS3 | Master | ROM | Original | 6522 on Ethernet header  | &FEA0 |
+| U/MAMMFS2 | Master | ROM | Original | Modem header | &FE80 |
+| U/MAMMFS3 | Master | ROM | Original | Ethernet header  | &FEA0 |
 | U/MAMMFST | Master | ROM | TurboMMC | Normal | &FE60 |
 | U/MMFS    | Model B | ROM | Original | Normal | &FE60 | 
 | U/MMFSDBG | Model B | ROM with debug | Original | Normal | &FE60 |

@@ -1,6 +1,6 @@
 # MMFS
 
-The following commands will select MMFS as the current filesystem:
+The following commands select MMFS as the current filesystem:
 * *MMFS
 * *DISK
 * *DISC

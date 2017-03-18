@@ -1,6 +1,48 @@
-# DUTILS
+# MMFS
+
+The following commands will select MMFS as the current filesystem:
+* *MMFS
+* *DISK
+* *DISC
+
+# DFS Compatible Commands
+
+The following commands work as per Acorn DFS 2.x:
+* *ACCESS
+* *BACKUP
+* *CLOSE
+* *COMPACT
+* *COPY
+* *DELETE
+* *DESTROY
+* *DIR
+* *DRIVE
+* *ENABLE
+* *EX
+* *FORM
+* *FREE
+* *INFO
+* *LIB
+* *MAP
+* *RENAME
+* *TITLE
+* *VERIFY
+* *WIPE
+
+The following commands work as per Acorn DFS 2.x Utilities:
+
+* *BUILD
+* *DUMP
+* *LIST
+* *ROMS
+* *TYPE
+
+See http://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_DiscSystemUGI2.pdf
+
+# DUTILS Commands
 
 The DUTILS commands replicate manual tasks such as inserting a disk into a drive.
+
 A list of the commands can be displayed by entering *HELP DUTILS on the command line.
 
 ## Parameters
@@ -16,9 +58,23 @@ assumed.
 
 Note: If disk titles contain spaces they must be enclosed in quotes.
 
-# Commands
+## Commands
 
-## DIN
+
+
+### DFREE
+### DOUT
+### DRECAT
+### DABOUT
+
+
+
+
+
+
+
+
+### DIN
 
 `DIN (<drv>) <dno>/<dsp>`
 
@@ -31,7 +87,7 @@ Example:
 Note: A disk cannot be in more than one drive at a time. E.g. if Disk 200 is in Drive 0, and the
 user enters *DIN 2 200, Disk 200 will then be in Drive 2, and “No Disk” will be in Drive 0.
 
-## DBOOT
+### DBOOT
 
 `DBOOT <dno>/<dsp>`
 
@@ -42,7 +98,7 @@ Example:
 *DBOOT Planetoid
 ```
 
-## DCAT
+### DCAT
 
 `DCAT ((<from dno>) <to dno>) (<adsp>)`
 
@@ -63,15 +119,15 @@ Example:
 Note: “P” after the disk title indicates that the disk is locked (read-only), and the number of disks
 found matching any specification is given at the bottom of the list.
 
-## DDISKS
+### DDRIVE
 
-`DDISKS (<drv>)`
+`DDRIVE (<drv>)`
 
 Lists the drives and which disks are currently “inserted”, plus their status.
 
 Example:
 ```
-*DDISKS
+*DDRIVE
 0: 99 Elite P
 1: 1 My Games
 2: 124 Meteors P
@@ -89,31 +145,18 @@ Example:
 *DLOCK REVS
 ```
 
-## DUNLOCK
+### DOP U
 
-`DUNLOCK <dno>/<dsp>`
+`DOP U <dno>/<dsp>`
 
 Unlocks a disk so that it can be written to.
 
 Example:
 ```
-*DUNLOCK “My Data”
+*DOP U “My Data”
 ```
 
-## DFREE
-
-`DFREE`
-
-Displays the number of unformatted disks, and the total number of formatted and unformatted
-disks.
-
-Example:
-```
-*DFREE
-20 of 510 disks free (unformatted)
-```
-
-## DKILL
+### DKILL
 
 `DKILL <dno>`
 
@@ -129,7 +172,7 @@ Kill 483 Junk Disk P : Y
 ```
 NB: This command does not change any data on the disk “surface” and can be undone using *DRESTORE.
 
-## DRESTORE
+### DRESTORE
 
 `DRESTORE <dno>`
 
@@ -140,7 +183,7 @@ Example:
 *DRESTORE 483
 ```
 
-## DNEW
+### DNEW
 
 `DNEW (<drv>)`
 
@@ -152,14 +195,35 @@ Example:
 Disk 100 in drive 0
 ```
 
-## DFORM
+
+
+
+
+
+
+
+### DFREE
+
+`DFREE`
+
+Displays the number of unformatted disks, and the total number of formatted and unformatted
+disks.
+
+Example:
+```
+*DFREE
+20 of 510 disks free (unformatted)
+```
+
+
+### DFORM
 
 `DFORM <dno>`
 
 Formats the specified unformatted disk. This is similar to *DRESTORE but a blank catalogue is
 written to the disk “surface”.
 
-## DONBOOT
+### DONBOOT
 
 `DONBOOT <drv> <dno>/<dsp>`
 
@@ -178,7 +242,7 @@ The title in the disk table is updated when *TITLE is used, or a (new) disk is f
 *DFORM or *DNEW. However, copying a disk using *BACKUP etc. will not update the “Disk
 Table”. In this case *DRECAT can be used to refresh the disk table.
 
-## DROM
+### DROM
 
 `DROM (<rom>) <fsp>`
 

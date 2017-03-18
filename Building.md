@@ -20,14 +20,14 @@ The following "User Port" versions are created:
 | Name | Machine | ROM/RAM | Interface | User Port Type | Base Address |
 | - | - | - | - | - | - |
 | U/EMMFS   | Electron | ROM | Original | EUP | &FCB0 |
-| U/EMMFSDB | Electron | ROM with debug  | Original | EUP | &FCB0 |
+| U/EMMFSDB | Electron | ROM + debug  | Original | EUP | &FCB0 |
 | U/ESWMMFS | Electron | S/W RAM | Original | EUP  | &FCB0 |
 | U/MAMMFS  | Master | ROM | Original | Normal  | &FE60 |
-| U/MAMMFS2 | Master | ROM | Original | Modem header | &FE80 |
-| U/MAMMFS3 | Master | ROM | Original | Ethernet header  | &FEA0 |
+| U/MAMMFS2 | Master | ROM | Original | Modem hdr | &FE80 |
+| U/MAMMFS3 | Master | ROM | Original | Ethernet hdr | &FEA0 |
 | U/MAMMFST | Master | ROM | TurboMMC | Normal | &FE60 |
 | U/MMFS    | Model B | ROM | Original | Normal | &FE60 | 
-| U/MMFSDBG | Model B | ROM with debug | Original | Normal | &FE60 |
+| U/MMFSDBG | Model B | ROM + debug | Original | Normal | &FE60 |
 | U/MMFST   | Model B | ROM  | TurboMMC | Normal | &FE60 |
 | U/SWMMFS  | Model B | S/W RAM | Original | Normal | &FE60 |
 | U/SWMMFST | Model B | S/W RAM | TurboMMC | Normal | &FE60 |
@@ -37,11 +37,11 @@ The following "Memory Mapped" versions are created:
 | Name | Machine | ROM/RAM | Interface | Base Address |
 | - | - | - | - | - |
 | M/EMMFS   | Electron | ROM | Memory mapped | &FE18 |
-| M/EMMFSDB | Electron | ROM with debug | Memory mapped | &FE18 |
+| M/EMMFSDB | Electron | ROM + debug | Memory mapped | &FE18 |
 | M/ESWMMFS | Electron | S/W RAM | Memory mapped |  &FE18 |
 | M/MAMMFS  | Master | ROM | Memory mapped | &FE18 |
 | M/MMFS    | Model B | ROM | Memory mapped |  &FE18 | 
-| M/MMFSDBG | Model B | ROM with debug | Memory mapped |  &FE18 |
+| M/MMFSDBG | Model B | ROM + debug | Memory mapped |  &FE18 |
 | M/SWMMFS  | Model B | S/W RAM | Memory mapped | &FE18 |
 
 The following "Electron Plus One Printer Port" versions are created:
@@ -49,8 +49,8 @@ The following "Electron Plus One Printer Port" versions are created:
 | Name | Machine | ROM/RAM | Interface | Base Address |
 | - | - | - | - | - |
 | M/EMMFS   | Electron | ROM | Printer port | &FC71/FC72 |
-| M/EMMFSDB | Electron | ROM with debug output | Printer port | &FC71/FC72 |
-| M/ESWMMFS | Electron | Sideways RAM | Printer port |  &FC71/FC72 |
+| M/EMMFSDB | Electron | ROM + debug | Printer port | &FC71/FC72 |
+| M/ESWMMFS | Electron | S/W RAM | Printer port |  &FC71/FC72 |
 
 
 To do a release build, run the release.sh script. The results will be in the releases/ directory.

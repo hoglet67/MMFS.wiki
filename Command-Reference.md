@@ -63,7 +63,7 @@ Note: If disk titles contain spaces they must be enclosed in quotes.
 
 ### DBOOT
 
-`DBOOT <dno>/<dsp>`
+Syntax: `DBOOT <dno>/<dsp>`
 
 Inserts specified disk into drive 0 and boots it (if boot option of disk set).
 
@@ -173,7 +173,7 @@ Example:
 
 ### DOP K
 
-`DOP K (<drv>)`
+`DOP K (<drive>)`
 
 Marks the disk in a drive as unformatted.
 
@@ -197,7 +197,7 @@ NB: This command does not change any data on the disk “surface” and can be u
 
 ### DOP R
 
-`DOP R (<drv>)`
+`DOP R (<drive>)`
 
 Marks a previously unformatted disk as in the drive as formatted.
 
@@ -223,7 +223,7 @@ Dir. :0.$         Lib :3.$
 
 ### DOP N
 
-`DOP N (<drv>)`
+`DOP N (<drive>)`
 
 Finds the first unformatted disk, formats it and places it in specified drive.
 

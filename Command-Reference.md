@@ -75,7 +75,7 @@ Example:
 
 ### DCAT
 
-`DCAT ((<from dno>) <to dno>) (<adsp>)`
+Syntax: `DCAT ((<from dno>) <to dno>) (<adsp>)`
 
 Lists disks in disk number order.
 
@@ -97,7 +97,7 @@ found matching any specification is given at the bottom of the list.
 
 ### DDRIVE
 
-`DDRIVE (<drive>)`
+Syntax: `DDRIVE (<drive>)`
 
 Lists the drives and which disks are currently “inserted”, plus their status.
 
@@ -113,7 +113,7 @@ Example:
 
 ### DFREE
 
-`DFREE`
+Syntax: `DFREE`
 
 Displays the number of unformatted disks, and the total number of formatted and unformatted
 disks.
@@ -128,7 +128,7 @@ Example:
 
 ### DIN
 
-`DIN (<drive>) <dno>/<dsp>`
+Syntax: `DIN (<drive>) <dno>/<dsp>`
 
 Insert specified disk into drive.
 
@@ -145,7 +145,7 @@ user enters *DIN 2 200, Disk 200 will then be in Drive 2, and “No Disk” will
 
 ### DOP P
 
-`DOP P (<drive>)`
+Syntax: `DOP P (<drive>)`
 
 Protects (locks) the disk in a drive so that it is read-only.
 
@@ -159,7 +159,7 @@ Example:
 
 ### DOP U
 
-`DOP U (<drive>)`
+Syntax: `DOP U (<drive>)`
 
 Unprotects (unlocks) the disk in a drive so that it can be written to.
 
@@ -173,7 +173,7 @@ Example:
 
 ### DOP K
 
-`DOP K (<drive>)`
+Syntax: `DOP K (<drive>)`
 
 Marks the disk in a drive as unformatted.
 
@@ -197,7 +197,7 @@ NB: This command does not change any data on the disk “surface” and can be u
 
 ### DOP R
 
-`DOP R (<drive>)`
+Syntax: `DOP R (<drive>)`
 
 Marks a previously unformatted disk as in the drive as formatted.
 
@@ -223,7 +223,7 @@ Dir. :0.$         Lib :3.$
 
 ### DOP N
 
-`DOP N (<drive>)`
+Syntax: `DOP N (<drive>)`
 
 Finds the first unformatted disk, formats it and places it in specified drive.
 
@@ -237,7 +237,7 @@ Disk 253 in drive :0
 
 ### DRECAT
 
-`DRECAT`
+Syntax: `DRECAT`
 
 Rebuilds the “Disk Table”. The disk table contains a copy of the disk title, plus the disk status (read-only, read/write, unformatted or invalid).
 
@@ -245,7 +245,7 @@ The title in the disk table is updated when *TITLE is used, or a (new) disk is f
 
 ### DABOUT
 
-`DABOUT`
+Syntax: `DABOUT`
 
 Prints the name of the original author of MMFS:
 

@@ -10,29 +10,48 @@ The hierarchy looks like:
 
 The currently supported interface types are:
 - U - User Port connected interface (most people will use this)
+- T - User Port connected TurboMMC interface
 - M - Memory Mapped SPI interface (used only in the BeebEm emulator)
 - E - Electron Plus One Printer Port connected interface (experimental)
 
-# User Port versions
+# User Port (normal) versions
 
-The following User Port versions are created:
+The following User Port (normal) versions are created:
 
 | Name | Machine | ROM/RAM | Interface | User Port Type | Base Address |
 | - | - | - | - | - | - |
 | U/EMMFS   | Electron | ROM | Original | EUP | &FCB0 |
 | U/EMMFSDB | Electron | ROM+Debug  | Original | EUP | &FCB0 |
 | U/ESWMMFS | Electron | S/W RAM | Original | EUP  | &FCB0 |
+| U/ZEMMFS  | Electron | ROM & RAM | Original | EUP | &FCB0 |
 | U/MAMMFS  | Master | ROM | Original | Normal  | &FE60 |
 | U/MAMMFS2 | Master | ROM | Original | Modem hdr | &FE80 |
 | U/MAMMFS3 | Master | ROM | Original | Ethernet hdr | &FEA0 |
-| U/MAMMFST | Master | ROM | TurboMMC | Normal | &FE60 |
 | U/MMFS    | Model B | ROM | Original | Normal | &FE60 | 
 | U/MMFSDBG | Model B | ROM+Debug | Original | Normal | &FE60 |
-| U/MMFST   | Model B | ROM  | TurboMMC | Normal | &FE60 |
 | U/SWMMFS  | Model B | S/W RAM | Original | Normal | &FE60 |
-| U/SWMMFST | Model B | S/W RAM | TurboMMC | Normal | &FE60 |
+| U/ZMMFS  | Model B | ROM & RAM | Original | Normal | &FE60 |
 
 Note: These are the versions most people will use.
+
+# User Port (TurboMMC)
+
+The following User Port (TurboMMC) versions are created:
+
+| Name | Machine | ROM/RAM | Interface | User Port Type | Base Address |
+| - | - | - | - | - | - |
+
+| T/EMMFS   | Electron | ROM | Original | EUP | &FCB0 |
+| T/EMMFSDB | Electron | ROM+Debug  | Original | EUP | &FCB0 |
+| T/ESWMMFS | Electron | S/W RAM | Original | EUP  | &FCB0 |
+| T/ZEMMFS  | Electron | ROM & RAM | Original | EUP | &FCB0 |
+| T/MAMMFS  | Master | ROM | Original | Normal  | &FE60 |
+| T/MAMMFS2 | Master | ROM | Original | Modem hdr | &FE80 |
+| T/MAMMFS3 | Master | ROM | Original | Ethernet hdr | &FEA0 |
+| T/MMFS    | Model B | ROM | Original | Normal | &FE60 | 
+| T/MMFSDBG | Model B | ROM+Debug | Original | Normal | &FE60 |
+
+(T/SWMMFS and T/ZMMFS not currently available to to space constraints)
 
 # Memory Mapped SPI versions
 

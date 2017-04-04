@@ -18,7 +18,7 @@ The currently supported interface types are:
 
 The following User Port (Original) versions are created:
 
-| Name | Machine | ROM/RAM | Page | User Port Type | Base Address |
+| Name | Machine | ROM/RAM | PAGE | User Port Type | Base Address |
 | - | - | - | - | - | - |
 | U/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
 | U/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
@@ -40,7 +40,7 @@ Note: The "Z" versions (ROM & RAM) should be programmed into ROM, and need an op
 
 The following User Port (TurboMMC) versions are created:
 
-| Name | Machine | ROM/RAM | Page | User Port Type | Base Address |
+| Name | Machine | ROM/RAM | PAGE | User Port Type | Base Address |
 | - | - | - | - | - | - |
 | T/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
 | T/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
@@ -58,7 +58,7 @@ The following User Port (TurboMMC) versions are created:
 
 The following Memory Mapped SPI versions are created:
 
-| Name | Machine | ROM/RAM | Page | Base Address |
+| Name | Machine | ROM/RAM | PAGE | Base Address |
 | - | - | - | - | - |
 | M/EMMFS   | Electron | ROM | &1900 | &FE18 |
 | M/EMMFSDB | Electron | ROM+Debug | &1900 | &FE18 |
@@ -76,7 +76,7 @@ Note: These versions should not be used on real hardware. They are for use in Be
 
 The following Electron Plus One Printer Port versions are created:
 
-| Name | Machine | ROM/RAM | Page | Base Address |
+| Name | Machine | ROM/RAM | PAGE | Base Address |
 | - | - | - | - | - |
 | M/EMMFS   | Electron | ROM | &1900 | &FC71/FC72 |
 | M/EMMFSDB | Electron | ROM + debug | &1900 | &FC71/FC72 |

@@ -42,7 +42,6 @@ The following User Port (TurboMMC) versions are created:
 
 | Name | Machine | ROM/RAM | Interface | User Port Type | Base Address |
 | - | - | - | - | - | - |
-
 | T/EMMFS   | Electron | ROM | Original | EUP | &FCB0 |
 | T/EMMFSDB | Electron | ROM+Debug  | Original | EUP | &FCB0 |
 | T/ESWMMFS | Electron | S/W RAM | Original | EUP  | &FCB0 |

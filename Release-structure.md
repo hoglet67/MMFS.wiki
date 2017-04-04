@@ -63,10 +63,12 @@ The following Memory Mapped SPI versions are created:
 | M/EMMFS   | Electron | ROM | Memory mapped | &FE18 |
 | M/EMMFSDB | Electron | ROM+Debug | Memory mapped | &FE18 |
 | M/ESWMMFS | Electron | S/W RAM | Memory mapped |  &FE18 |
+| M/ZEMMFS  | Electron | ROM & RAM | Memory mapped | &FE18 |
 | M/MAMMFS  | Master | ROM | Memory mapped | &FE18 |
 | M/MMFS    | Model B | ROM | Memory mapped |  &FE18 | 
 | M/MMFSDBG | Model B | ROM+Debug | Memory mapped |  &FE18 |
 | M/SWMMFS  | Model B | S/W RAM | Memory mapped | &FE18 |
+| M/ZMMFS   | Model B | ROM & RAM | Memory mapped | &FE18 |
 
 Note: These versions should not be used on real hardware. They are for use in BeebEm only. Even then, you will probably struggle to get them to work! For more info, see [here](http://www.stardot.org.uk/forums/viewtopic.php?p=131428#p131428).
 

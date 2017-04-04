@@ -23,7 +23,7 @@ The following User Port (Original) versions are created:
 | U/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
 | U/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
 | U/ESWMMFS | Electron | S/W RAM | &E00 | EUP  | &FCB0 |
-| U/ZEMMFS  | Electron | ROM+S/W RAM | &E00 | EUP | &FCB0 |
+| U/ZEMMFS  | Electron | ROM+RAM | &E00 | EUP | &FCB0 |
 | U/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
 | U/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
 | U/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
@@ -58,17 +58,17 @@ The following User Port (TurboMMC) versions are created:
 
 The following Memory Mapped SPI versions are created:
 
-| Name | Machine | ROM/RAM | Interface | Base Address |
+| Name | Machine | ROM/RAM | Page | Base Address |
 | - | - | - | - | - |
-| M/EMMFS   | Electron | ROM | Memory mapped | &FE18 |
-| M/EMMFSDB | Electron | ROM+Debug | Memory mapped | &FE18 |
-| M/ESWMMFS | Electron | S/W RAM | Memory mapped |  &FE18 |
-| M/ZEMMFS  | Electron | ROM & RAM | Memory mapped | &FE18 |
-| M/MAMMFS  | Master | ROM | Memory mapped | &FE18 |
-| M/MMFS    | Model B | ROM | Memory mapped |  &FE18 | 
-| M/MMFSDBG | Model B | ROM+Debug | Memory mapped |  &FE18 |
-| M/SWMMFS  | Model B | S/W RAM | Memory mapped | &FE18 |
-| M/ZMMFS   | Model B | ROM & RAM | Memory mapped | &FE18 |
+| M/EMMFS   | Electron | ROM | &1900 | &FE18 |
+| M/EMMFSDB | Electron | ROM+Debug | &1900 | &FE18 |
+| M/ESWMMFS | Electron | S/W RAM | &E00 |  &FE18 |
+| M/ZEMMFS  | Electron | ROM & RAM | &E00 | &FE18 |
+| M/MAMMFS  | Master | ROM | &E00 | &FE18 |
+| M/MMFS    | Model B | ROM | &1900 |  &FE18 | 
+| M/MMFSDBG | Model B | ROM+Debug | &1900 |  &FE18 |
+| M/SWMMFS  | Model B | S/W RAM | &E00 | &FE18 |
+| M/ZMMFS   | Model B | ROM & RAM | &E00 | &FE18 |
 
 Note: These versions should not be used on real hardware. They are for use in BeebEm only. Even then, you will probably struggle to get them to work! For more info, see [here](http://www.stardot.org.uk/forums/viewtopic.php?p=131428#p131428).
 
@@ -76,11 +76,11 @@ Note: These versions should not be used on real hardware. They are for use in Be
 
 The following Electron Plus One Printer Port versions are created:
 
-| Name | Machine | ROM/RAM | Interface | Base Address |
+| Name | Machine | ROM/RAM | Page | Base Address |
 | - | - | - | - | - |
-| M/EMMFS   | Electron | ROM | Printer port | &FC71/FC72 |
-| M/EMMFSDB | Electron | ROM + debug | Printer port | &FC71/FC72 |
-| M/ESWMMFS | Electron | S/W RAM | Printer port |  &FC71/FC72 |
+| M/EMMFS   | Electron | ROM | &1900 | &FC71/FC72 |
+| M/EMMFSDB | Electron | ROM + debug | &1900 | &FC71/FC72 |
+| M/ESWMMFS | Electron | S/W RAM | &E00 |  &FC71/FC72 |
 
 Note: These are currently experimental. Please report any issues here:
 - [Simple Electron MMC Interface](http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=12737)

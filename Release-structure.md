@@ -34,6 +34,8 @@ The following User Port (normal) versions are created:
 
 Note: These are the versions most people will use.
 
+Note: The "Z" versions (ROM & RAM) should be programmed into ROM, and need an open sideways RAM slot to work. On power up (and Ctrl-Break) a boot loader copies the ROM into sideways RAM. 
+
 # User Port (TurboMMC)
 
 The following User Port (TurboMMC) versions are created:

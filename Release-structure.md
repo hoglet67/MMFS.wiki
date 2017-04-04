@@ -9,28 +9,28 @@ The hierarchy looks like:
 ```
 
 The currently supported interface types are:
-- U - User Port connected interface (most people will use this)
-- T - User Port connected TurboMMC interface
+- U - User Port connected "Original" interface (most people will use this)
+- T - User Port connected "TurboMMC" interface
 - M - Memory Mapped SPI interface (used only in the BeebEm emulator)
 - E - Electron Plus One Printer Port connected interface (experimental)
 
-# User Port (normal) versions
+# User Port (Original) versions
 
-The following User Port (normal) versions are created:
+The following User Port (Original) versions are created:
 
-| Name | Machine | ROM/RAM | Interface | User Port Type | Base Address |
+| Name | Machine | ROM/RAM | Page | User Port Type | Base Address |
 | - | - | - | - | - | - |
-| U/EMMFS   | Electron | ROM | Original | EUP | &FCB0 |
-| U/EMMFSDB | Electron | ROM+Debug  | Original | EUP | &FCB0 |
-| U/ESWMMFS | Electron | S/W RAM | Original | EUP  | &FCB0 |
-| U/ZEMMFS  | Electron | ROM & RAM | Original | EUP | &FCB0 |
-| U/MAMMFS  | Master | ROM | Original | Normal  | &FE60 |
-| U/MAMMFS2 | Master | ROM | Original | Modem hdr | &FE80 |
-| U/MAMMFS3 | Master | ROM | Original | Ethernet hdr | &FEA0 |
-| U/MMFS    | Model B | ROM | Original | Normal | &FE60 | 
-| U/MMFSDBG | Model B | ROM+Debug | Original | Normal | &FE60 |
-| U/SWMMFS  | Model B | S/W RAM | Original | Normal | &FE60 |
-| U/ZMMFS  | Model B | ROM & RAM | Original | Normal | &FE60 |
+| U/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
+| U/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
+| U/ESWMMFS | Electron | S/W RAM | &E00 | EUP  | &FCB0 |
+| U/ZEMMFS  | Electron | ROM+S/W RAM | &E00 | EUP | &FCB0 |
+| U/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
+| U/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
+| U/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
+| U/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
+| U/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
+| U/SWMMFS  | Model B | S/W RAM | &E00 | Normal | &FE60 |
+| U/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
 
 Note: These are the versions most people will use.
 
@@ -40,17 +40,17 @@ Note: The "Z" versions (ROM & RAM) should be programmed into ROM, and need an op
 
 The following User Port (TurboMMC) versions are created:
 
-| Name | Machine | ROM/RAM | Interface | User Port Type | Base Address |
+| Name | Machine | ROM/RAM | Page | User Port Type | Base Address |
 | - | - | - | - | - | - |
-| T/EMMFS   | Electron | ROM | Original | EUP | &FCB0 |
-| T/EMMFSDB | Electron | ROM+Debug  | Original | EUP | &FCB0 |
-| T/ESWMMFS | Electron | S/W RAM | Original | EUP  | &FCB0 |
-| T/ZEMMFS  | Electron | ROM & RAM | Original | EUP | &FCB0 |
-| T/MAMMFS  | Master | ROM | Original | Normal  | &FE60 |
-| T/MAMMFS2 | Master | ROM | Original | Modem hdr | &FE80 |
-| T/MAMMFS3 | Master | ROM | Original | Ethernet hdr | &FEA0 |
-| T/MMFS    | Model B | ROM | Original | Normal | &FE60 | 
-| T/MMFSDBG | Model B | ROM+Debug | Original | Normal | &FE60 |
+| T/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
+| T/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
+| T/ESWMMFS | Electron | S/W RAM | &E00 | EUP  | &FCB0 |
+| T/ZEMMFS  | Electron | ROM & RAM | &E00 | EUP | &FCB0 |
+| T/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
+| T/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
+| T/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
+| T/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
+| T/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
 
 (T/SWMMFS and T/ZMMFS not currently available to to space constraints)
 

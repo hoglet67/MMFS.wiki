@@ -27,11 +27,11 @@ The following User Port (Original) versions are created:
 | U/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
 | U/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
 | U/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
+| U/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
 | U/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
 | U/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
 | U/SWMMFS  | Model B | S/W RAM | &E00 | Normal | &FE60 |
 | U/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
-| U/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
 
 Note: These are the versions most people will use.
 
@@ -51,10 +51,10 @@ The following User Port (TurboMMC) versions are created:
 | T/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
 | T/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
 | T/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
+| T/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
 | T/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
 | T/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
 | T/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
-| T/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
 
 # Memory Mapped SPI versions
 
@@ -67,11 +67,11 @@ The following Memory Mapped SPI versions are created:
 | M/ESWMMFS | Electron | S/W RAM | &E00 |  &FE18 |
 | M/ZEMMFS  | Electron | ROM & RAM | &E00 | &FE18 |
 | M/MAMMFS  | Master | ROM | &E00 | &FE18 |
+| M/SWMMFS+ | Model B+ | ROM | &E00 | &FE18 |
 | M/MMFS    | Model B | ROM | &1900 |  &FE18 | 
 | M/MMFSDBG | Model B | ROM+Debug | &1900 |  &FE18 |
 | M/SWMMFS  | Model B | S/W RAM | &E00 | &FE18 |
 | M/ZMMFS   | Model B | ROM & RAM | &E00 | &FE18 |
-| M/SWMMFS+ | Model B+ | ROM | &E00 | &FE18 |
 
 Note: These versions should not be used on real hardware. They are for use in BeebEm only. Even then, you will probably struggle to get them to work! For more info, see [here](http://www.stardot.org.uk/forums/viewtopic.php?p=131428#p131428).
 

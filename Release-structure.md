@@ -1,6 +1,6 @@
-The release package is a ZIP file, containing: 
+This page describes version 1.35 (and later) releases.
 
-The hierarchy looks like:
+The release package is a ZIP file, folders for each supported interface type:
 ```
   <interface type>/mmfs.ssd       - a SSD disk image containing all versions
   <interface type>/<version>.inf  - not important
@@ -31,6 +31,7 @@ The following User Port (Original) versions are created:
 | U/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
 | U/SWMMFS  | Model B | S/W RAM | &E00 | Normal | &FE60 |
 | U/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
+| U/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
 
 Note: These are the versions most people will use.
 
@@ -45,14 +46,15 @@ The following User Port (TurboMMC) versions are created:
 | T/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
 | T/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
 | T/ESWMMFS | Electron | S/W RAM | &E00 | EUP  | &FCB0 |
+| T/ZEMMFS  | Electron | ROM+RAM | &E00 | EUP | &FCB0 |
 | T/ZEMMFS  | Electron | ROM & RAM | &E00 | EUP | &FCB0 |
 | T/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
 | T/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
 | T/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
 | T/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
 | T/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
-
-(T/SWMMFS and T/ZMMFS not currently available to to space constraints)
+| T/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
+| T/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
 
 # Memory Mapped SPI versions
 
@@ -69,6 +71,7 @@ The following Memory Mapped SPI versions are created:
 | M/MMFSDBG | Model B | ROM+Debug | &1900 |  &FE18 |
 | M/SWMMFS  | Model B | S/W RAM | &E00 | &FE18 |
 | M/ZMMFS   | Model B | ROM & RAM | &E00 | &FE18 |
+| M/SWMMFS+ | Model B+ | ROM | &E00 | &FE18 |
 
 Note: These versions should not be used on real hardware. They are for use in BeebEm only. Even then, you will probably struggle to get them to work! For more info, see [here](http://www.stardot.org.uk/forums/viewtopic.php?p=131428#p131428).
 

@@ -46,7 +46,6 @@ The following User Port (TurboMMC) versions are created:
 | T/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
 | T/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
 | T/ESWMMFS | Electron | S/W RAM | &E00 | EUP  | &FCB0 |
-| T/ZEMMFS  | Electron | ROM+RAM | &E00 | EUP | &FCB0 |
 | T/ZEMMFS  | Electron | ROM & RAM | &E00 | EUP | &FCB0 |
 | T/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
 | T/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |

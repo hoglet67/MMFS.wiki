@@ -50,9 +50,10 @@ The following User Port (TurboMMC) versions are created:
 | T/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
 | T/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
 | T/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
-| T/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
+| T/SWMMFS+ | Model B+ | S/W RAM | &E00 | Normal | &FE60 |
 | T/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
 | T/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
+| T/SWMMFS | Model B | S/W RAM | &E00 | Normal | &FE60 |
 | T/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
 
 # Memory Mapped SPI versions

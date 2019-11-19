@@ -90,6 +90,9 @@ The following Electron Plus One Printer Port versions are created:
 | E/EMMFSDB | Electron | ROM + debug | &1900 | &FC71/FC72 |
 | E/ESWMMFS | Electron | S/W RAM | &E00 |  &FC71/FC72 |
 
+Note: The Electron printer port versions are currently experimental. Please report any issues here:
+- [Simple Electron MMC Interface](http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=12737)
+
 # Beeb Printer Port versions
 
 The following Beeb Printer Port versions are created:
@@ -103,5 +106,5 @@ The following Beeb Printer Port versions are created:
 | P/SWMMFS  | Model B | S/W RAM | &E00 | &FE60 |
 | P/ZMMFS  | Model B | ROM & RAM | &E00 | &FE60 |
 
-Note: The printer port versions are currently experimental. Please report any issues here:
-- [Simple Electron MMC Interface](http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=12737)
+Note: The Beeb printer port versions are currently experimental. Please report any issues here:
+- [MMFS SD Card on the BBC B Printer Port?](https://stardot.org.uk/forums/viewtopic.php?f=3&t=17827)

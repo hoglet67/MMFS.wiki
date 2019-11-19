@@ -95,7 +95,7 @@ The following Electron Plus One Printer Port versions are created:
 The following Beeb Printer Port versions are created:
 
 | Name | Machine | ROM/RAM | PAGE | Base Address |
-| - | - | - | - | - | - |
+| - | - | - | - | - |
 | P/MAMMFS  | Master | ROM | &E00 | &FE60 |
 | P/SWMMFS+ | Model B+ | ROM | &E00 | &FE60 |
 | P/MMFS    | Model B | ROM | &1900 | &FE60 | 

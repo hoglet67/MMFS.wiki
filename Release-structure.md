@@ -13,6 +13,7 @@ The currently supported interface types are:
 - T - User Port connected "TurboMMC" interface
 - M - Memory Mapped SPI interface (used only in the BeebEm emulator)
 - E - Electron Plus One Printer Port connected interface (experimental)
+- P - BBC Printer Port connected interface (experimental)
 
 # User Port (Original) versions
 
@@ -29,6 +30,8 @@ The following User Port (Original) versions are created:
 | U/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
 | U/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
 | U/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
+| U/MMFS2   | Model B | ROM | &1900 | Other | &FE80 | 
+| U/MMFS3   | Model B | ROM | &1900 | Other | &FEA0 | 
 | U/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
 | U/SWMMFS  | Model B | S/W RAM | &E00 | Normal | &FE60 |
 | U/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
@@ -52,6 +55,8 @@ The following User Port (TurboMMC) versions are created:
 | T/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
 | T/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
 | T/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
+| T/MMFS2   | Model B | ROM | &1900 | Other | &FE60 | 
+| T/MMFS3   | Model B | ROM | &1900 | Other | &FEA0 | 
 | T/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
 | T/SWMMFS | Model B | S/W RAM | &E00 | Normal | &FE60 |
 | T/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
@@ -81,9 +86,22 @@ The following Electron Plus One Printer Port versions are created:
 
 | Name | Machine | ROM/RAM | PAGE | Base Address |
 | - | - | - | - | - |
-| M/EMMFS   | Electron | ROM | &1900 | &FC71/FC72 |
-| M/EMMFSDB | Electron | ROM + debug | &1900 | &FC71/FC72 |
-| M/ESWMMFS | Electron | S/W RAM | &E00 |  &FC71/FC72 |
+| E/EMMFS   | Electron | ROM | &1900 | &FC71/FC72 |
+| E/EMMFSDB | Electron | ROM + debug | &1900 | &FC71/FC72 |
+| E/ESWMMFS | Electron | S/W RAM | &E00 |  &FC71/FC72 |
 
-Note: These are currently experimental. Please report any issues here:
+# Beeb Printer Port versions
+
+The following Beeb Printer Port versions are created:
+
+| Name | Machine | ROM/RAM | PAGE | Base Address |
+| - | - | - | - | - | - |
+| P/MAMMFS  | Master | ROM | &E00 | &FE60 |
+| P/SWMMFS+ | Model B+ | ROM | &E00 | &FE60 |
+| P/MMFS    | Model B | ROM | &1900 | &FE60 | 
+| P/MMFSDBG | Model B | ROM+Debug | &1900 | &FE60 |
+| P/SWMMFS  | Model B | S/W RAM | &E00 | &FE60 |
+| P/ZMMFS  | Model B | ROM & RAM | &E00 | &FE60 |
+
+Note: The printer port versions are currently experimental. Please report any issues here:
 - [Simple Electron MMC Interface](http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=12737)

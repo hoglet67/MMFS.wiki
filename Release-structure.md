@@ -1,4 +1,4 @@
-This page describes version 1.35 (and later) releases.
+This page describes version 1.44 (and later) releases.
 
 The release package is a ZIP file, folders for each supported interface type:
 ```

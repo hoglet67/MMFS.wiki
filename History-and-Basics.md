@@ -11,5 +11,6 @@ Like similar projects, MMFS stores multiple floppy images in a single 60MB File 
 
 The file looked for has the filename "BEEB.mmb" and needs to be unfragmented. The best way to prepare an SD Card is to add the BEEB.mmb to an empty SD Card. If you get issues it can sometimes be useful to format the SD Card from scratch using a formatting program from the [SD Card Association](https://www.sdcard.org/downloads/formatter/).
 
-
+## MMB Files
+If you run windows you may like to use [MMB Imager by Martin Mather](https://github.com/dandelion-labs/MMBImager) this allows you to add SSD files and extract SSD Files from an MMB file when the SD Card is plugged into a Windows PC.
 

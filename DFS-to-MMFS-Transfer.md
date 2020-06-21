@@ -12,7 +12,7 @@ MMFS does the copying with a small BBC Basic program which has the following fea
 * copies 8 tracks at a time
 * Has good error handling
 
-The programs are provided in a .ssd image which is part of the release and can be downloaded from the release zip and placed in a spare slot (disk) on your SDCARD.
+The programs are provided in a .ssd image which is part of the MMFS release and can be downloaded from the release zip and placed in a spare slot (disk) on your SDCARD.
 
 ## IDTOM
 This copies from floppies to SD Card. This is great for archiving your precious floppy disks or using them on an emulator of BEEB FPGA.

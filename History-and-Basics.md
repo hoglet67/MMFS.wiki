@@ -7,7 +7,7 @@ The other issue is transferring data from our Acorn computers to modern PCs. We 
 
 This is where projects like MMFS come in by replacing the floppy drive with a very simple piece of hardware on the USER PORT (or other ports) and a bunch of floppies with an SD Card.
 ## Basics
-Like similar projects, MMFS stores multiple floppy images in a single 60MB File on a FAT formatted SD Card. Just like DFS, the software is stored in a Sideways ROM (or Sideways RAM) image.
+Like similar projects, MMFS stores multiple floppy images in a single 60MB File on a FAT formatted SD Card. Just like DFS, the filing system software is stored in a Sideways ROM (or Sideways RAM) image.
 
 The file looked for has the filename "BEEB.mmb" and needs to be unfragmented. The best way to prepare an SD Card is to add the BEEB.mmb to an empty SD Card. If you get issues it can sometimes be useful to format the SD Card from scratch using a formatting program from the [SD Card Association](https://www.sdcard.org/downloads/formatter/).
 

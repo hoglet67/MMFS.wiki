@@ -5,7 +5,7 @@ The next level up was floppy disks. These were much faster and more convenient. 
 
 The other issue is transferring data from our Acorn computers to modern PCs. We routinely using floppies on computers long ago and even when we did reading Acorn disks was not straightforward.
 
-This is where projects like MMFS come in by replacing the floppy drive with a very simple piece of hardware on the USER PORT (or other ports) and a bunch of floppies with an SD Card.
+This is where projects like MMFS come in by replacing the floppy drive with a very simple piece of hardware on the USER PORT (or other ports) and a bunch of floppies with an SD Card (or MicroSD Card).
 ## Basics
 Like similar projects, MMFS stores multiple floppy images in a single 60MB File on a FAT formatted SD Card. Just like DFS, the filing system software is stored in a Sideways ROM (or Sideways RAM) image.
 

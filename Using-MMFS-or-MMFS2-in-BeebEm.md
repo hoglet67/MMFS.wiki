@@ -37,6 +37,8 @@ C:\Program Files (x86)\BeebEm\Hardware
 
 ## Configure mmbeebXL to point to a disk image
 
+This is the most fiddly step!
+
 If using MMFS v1, the Disk Image should be a normal BEEB.MMB file. If using MMFS v2, the Disk Image should be a raw disk image of a FAT-32 formatted SD Card. See below for how to create this disk image file.
 
 By default, mmbeebXL looks for a disk image file called C:\BEEB.MMB. This will typically be read-only, unless you run BeebEm as Administrator, and any commands that try to write data back will fail with a MMC Write Error. So it's best to point mmbeebXL.dll to a disk image in your own user directory.

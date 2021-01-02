@@ -73,13 +73,13 @@ Enter mmc.cfg as the file name and click the SAVE button.
 
 5. Check the mmc.cfg file has been created in the correct location.
 
-## Copy your disk image to your Documents directory
+## Copy your disk image to your home directory
 
 If using MMFS v1, the Disk Image should be a BEEB.MMB file
 
 If using MMFS v2, the Disk Image should be a raw disk image of a FAT-32 formatted SD Card (either the whole card, or just the FAT-32 partition). You can create this file using dd in Linux (e.g. dd if=/dev/sdc1 of=beeb.img). Or in Windows use Win32DiskImager.
 
-The disk image file can be placed anywhere you like under your home directory. Just make you have created a mmc.cfg file (in the BeebEm programe directory) containing the full path. Double check this, as a single extra space or a terminating carriage return will cause it not to work!
+The disk image file can be placed anywhere you like under your home directory. Just make you have created a mmc.cfg file (in the BeebEm program directory) containing the full path. Double check this, as a single extra space or a terminating carriage-return will cause it not to work!
 
 (Sorry, it's not possible to have mmbeebXL.dll work against an actual SD card, or against a directory full of files.)
 

@@ -45,9 +45,11 @@ By default, mmbeebXL looks for a disk image file called C:\BEEB.MMB. This will t
 
 To configure mmbeebXL.dll to load the disk image file from another path, you need to create a file called mmc.cfg in the BeebEm program directory that contains just the new path (and nothing else at all, not even a carriage return!)
 
-To create the file mmc.cfg, first start Notepad as Administrator (using right-click Run-as-an-Administrator).
+To create the file mmc.cfg, follow these steps:
 
-Type the path of your disk image file into notepad.
+1. Start Notepad as Administrator (using right-click Run-as-an-Administrator).
+
+2. Type the path of your disk image file into notepad.
 
 For MMFS v1 this should be a standard BEEB.MMB file, for example:
 ```
@@ -61,13 +63,15 @@ C:\Users\David Banks\Documents\beeb.img
 
 Important: just enter the file path, specifically DO NOT add a carriage return at the end!
 
-Then do File/Save As... and navigate to:
+3. Do File/Save As... and navigate to:
 ```
 C:\Program Files (x86)\BeebEm
 ```
 Enter mmc.cfg as the file name and click the SAVE button.
 
-Now exit notepad, and check the mmc.cfg file has been created in the correct location.
+4. Exit notepad
+
+5. Check the mmc.cfg file has been created in the correct location.
 
 ## Copy your disk image to your Documents directory
 

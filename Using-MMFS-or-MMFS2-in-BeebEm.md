@@ -35,6 +35,8 @@ https://stardot.org.uk/forums/download/file.php?id=63444
 C:\Program Files (x86)\BeebEm\Hardware
 ```
 
+Note: there are older version of the mmbeeb DLL (called mmbeeb.dll). These limit the max image size to 2GB, and also reportedly do not work in recent versions of BeebEm. It's recommended to only use the new version (called mmbeebXL.dll).
+
 ## Configure mmbeebXL to point to a disk image
 
 This is the most fiddly step!

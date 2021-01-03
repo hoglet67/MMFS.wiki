@@ -35,8 +35,6 @@ https://stardot.org.uk/forums/download/file.php?id=63444
 C:\Program Files (x86)\BeebEm\Hardware
 ```
 
-Note: there are older version of the mmbeeb DLL (called mmbeeb.dll). These limit the max image size to 2GB, and also reportedly do not work in recent versions of BeebEm. It's recommended to only use the new version (called mmbeebXL.dll).
-
 ## Configure mmbeebXL to point to a disk image
 
 This is the most fiddly step!
@@ -82,6 +80,8 @@ If using MMFS v1, the Disk Image should be a BEEB.MMB file
 If using MMFS v2, the Disk Image should be a raw disk image of a FAT-32 formatted SD Card (either the whole card, or just the FAT-32 partition). You can create this file using dd in Linux (e.g. dd if=/dev/sdc1 of=beeb.img). Or in Windows use Win32DiskImager.
 
 The disk image file can be placed anywhere you like under your home directory. Just make you have created a mmc.cfg file (in the BeebEm program directory) containing the full path. Double check this, as a single extra space or a terminating carriage-return will cause it not to work!
+
+Important: mmbeebXL.dll is currently limited to disk images that are 2GB in size. With larger disk images, you get a Card? error. This was meant to have been fixed in the latest version of mmbeebXL.dll, but that appears not to be the case in practice.
 
 (Sorry, it's not possible to have mmbeebXL.dll work against an actual SD card, or against a directory full of files.)
 

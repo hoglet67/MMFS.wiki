@@ -116,11 +116,13 @@ Start BeebEm
 
 2. Select Hardware/Model B Floppy Controller/Select FDC Board... and choose mmbeebXL.dll
 
+(ignore the error about not being able to find C:\beeb.mmb at this stage)
+
 3. Select Hardware/Edit ROM Configuration, click on ROM 14 (DNFS) and press Select ROM, then navigate to BBC and select MMFS.rom then press Open. Next press Save Config, select Roms.cfg, and press SAVE (and Yes to overwrite the existing file). Finally, press OK to close the Rom Configuration Window.
 
 4. Select Options/Save Preferences
 
-5. Select File/Reset
+5. Select File/Exit then restart BeebEm
 
 ## Troubleshooting
 

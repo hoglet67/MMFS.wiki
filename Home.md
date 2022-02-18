@@ -6,6 +6,20 @@ MMFS is one of several ROMs that allow modern SD Cards to be used on a Beeb with
 
 MMFS was written by Martin Mather in 2012, but seems to have been forgotten about until it was rediscovered in 2015.
 
+# MMFSv1 and MMFSv2
+
+MMFS is provided in two versions which differ in the way that floppy disc images are stored on the SD card.
+
+In MMFSv1 there are many floppy disc images bundled into a single MMB file on an SD Card.
+
+In MMFSv2 floppy disc image files are stored directly on a FAT32 formatted SD Card without any MMB file.
+
+MMFSv2 is not intended as a replacement for MMFSv1, but rather supports a different mode of operation. 
+ 
+In both versions of MMFS the individual disc images may be loaded into virtual drives for access from the BBC Micro using commands like *DIN explained in the Command Reference.
+
+Both versions will be maintained in parallel for the forseable future.
+
 # Features
 
 MMFS has the following features:

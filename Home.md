@@ -18,7 +18,7 @@ MMFSv2 is not intended as a replacement for MMFSv1, but rather supports a differ
  
 In both versions of MMFS the individual disc images may be loaded into virtual drives for access from the BBC Micro using commands like *DIN explained in the Command Reference.
 
-Both versions will be maintained in parallel for the forseable future.
+Both versions will be developed in parallel for the forseable future.
 
 # Features
 

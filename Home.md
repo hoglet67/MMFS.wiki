@@ -20,6 +20,8 @@ In both versions of MMFS the individual disc images may be loaded into virtual d
 
 Both versions will be developed in parallel for the forseable future.
 
+While it is possible to have the MMFSv1 and MMFSv2 ROMs installed at the same time, it rarely makes sense to do this because they access disk images in different ways. So a disk image that is visible to MMFSv1 will not be visible to MMFSv2 (and visa versa). In addition, on a Model B you would need to use a ROM manager to make sure only one of them is active at a time, otherwise the default value of PAGE will be too high for most games. On a Master it's easier, because of better support in MOS 3.2 for multiple file systems.
+
 # Features
 
 MMFS has the following features:
@@ -41,6 +43,7 @@ See [[DFS to MMFS Transfer]]
 
 MMFS supports multiple machines:
 - Model B
+- Model B+
 - Master 128 (and Master Compact)
 - Electron
 
@@ -60,7 +63,7 @@ MMFS supports multiple ways of connecting to the machine:
 - Electron Printer Port (&FC71/&FC72)
 - Memory mapped SPI interface (&FE18)
 
-For more details on finding the release appropriate to you, refer to the [[Release Structure]] page.
+There is a different MMFS ROM image for each of these hardware configurations, and the MMFS release .zip file includes all of them in a hierarchical folder structure. One of the challenges for someone getting started with MMFS is to select the image that most appropriate to their machine and the type of interface adapter. For more details on selecting the right ROM image, please refer to the [[Release Structure]] page.
 
 # Support
 

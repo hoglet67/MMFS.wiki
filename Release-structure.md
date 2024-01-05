@@ -1,112 +1,52 @@
-# THIS PAGE IS OUT OF DATE AND NEEDS UPDATING #
+This page documents the release package structure of MMFS and MMFS2 versions 1_55_1 (and later).
 
-This page describes version 1.44 (and later) releases.
+For earlier versions see [this page](https://github.com/hoglet67/MMFS/wiki/Release-structure/e1e3d9386a5fc2f606029a16ac4c593ba365a5e2)
 
-The release package is a ZIP file, folders for each supported interface type:
+The release package is a ZIP file with the following two-level folder structure:
 ```
-  <interface type>/mmfs.ssd       - a SSD disk image containing all versions
-  <interface type>/<version>.inf  - not important
-  <interface type>/<version>.rom  - a 16KB ROM image
-  <interface type>/<version>.lst  - an assembly listing for reference
+  <mmfs><interface type>/mmfs.ssd - a SSD disk image containing all builds
+  <mmfs><interface type>/<build>.rom  - a 16KB Sideways ROM/RAM image
+  <mmfs><interface type>/<build>.lst  - an assembly listing for reference/debugging
 ```
+The top level of the folder structure contains just two entries:
+* MMFS for the classic version of MMFS that works with a single MMB file
+* MMFS2 for the later version of MMFS that works with individual SSD and DSD files
 
-The currently supported interface types are:
-- U - User Port connected "Original" interface (most people will use this)
-- T - User Port connected "TurboMMC" interface
-- M - Memory Mapped SPI interface (used only in the BeebEm emulator)
-- E - Electron Plus One Printer Port connected interface (experimental)
-- P - BBC Printer Port connected interface (experimental)
+The second level of the folder structure has several entries, one per interface type:
+* U  - Standard User Port (&FE60 on the Model B/Master or &FCB0 on the Electron) - Non-Turbo interface
+* U2 - Alternative User Port (&FE80) - Non-Turbo interface
+* U3 - Alternative User Port (&FEA0) - Non-Turbo interface
+* T  - Standard User Port (&FE60 on BBC/Master or &FCB0 on Electron) - Turbo interface
+* T2 - Alternative User Port (&FE80) - Turbo interface
+* T3 - Alternative User Port (&FEA0) - Turbo interface
+* P  - Model B/Master Printer Port connected interface (see this [this thread](https://www.stardot.org.uk/forums/viewtopic.php?f=3&t=17827))
+* E  - Electron Plus One Printer Port connected interface (see this [this thread](https://www.stardot.org.uk/forums/viewtopic.php?f=3&t=12737)) 
+* M  - Memory Mapped SPI interface (&FE1C on the Model B and &FEDC on the Master). This version is for use in in emulators (b-em and beebem) and in BeebFPGA. 
+* G  - Electron Mega Games Console - under development with Dave Hitchens
 
-# User Port (Original) versions
+Here we are using interface to cover both the type of SD card interface (e.g. turbo vs non-turbo) and how it's connected to your Acorn computer.
 
-The following User Port (Original) versions are created:
+Note, the builds for the printer port connected interfaces ("P" and "E") only support the Non-Turbo interface hardware.
 
-| Name | Machine | ROM/RAM | PAGE | User Port Type | Base Address |
-| - | - | - | - | - | - |
-| U/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
-| U/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
-| U/ESWMMFS | Electron | S/W RAM | &E00 | EUP  | &FCB0 |
-| U/ZEMMFS  | Electron | ROM+RAM | &E00 | EUP | &FCB0 |
-| U/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
-| U/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
-| U/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
-| U/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
-| U/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
-| U/MMFS2   | Model B | ROM | &1900 | Other | &FE80 | 
-| U/MMFS3   | Model B | ROM | &1900 | Other | &FEA0 | 
-| U/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
-| U/SWMMFS  | Model B | S/W RAM | &E00 | Normal | &FE60 |
-| U/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
+Within the interface folder are the actual 16KB ROM files, for example:
+```
+MMFS.rom     - BBC Model B MMFS (PAGE=&1900)
+SWMMFS.rom   - BBC Model B MMFS using SWRAM (PAGE=&E00)
+ZMMFS.rom    - BBC Model B MMFS using SWRAM (PAGE=&E00) wrapped with bootloader
+MMFSDBG.rom  - BBC Model B MMFS with debug enabled (PAGE=&1900)
 
-Note: These are the versions most people will use.
+EMMFS.rom    - Electron MMFS (PAGE=&1900)
+ESWMMFS.rom  - Electron MMFS using SWRAM (PAGE=&E00)
+ZEMMFS.rom   - Electron MMFS using SWRAM (PAGE=&E00) wrapped with bootloader
+EMMFSDB.rom  - Electron MMFS with debug enabled (PAGE=&1900)
 
-Note: The "Z" versions (ROM & RAM) should be programmed into ROM, and need an open sideways RAM slot to work. On power up (and Ctrl-Break) a boot loader copies the ROM into sideways RAM. 
+SWMMFS+.rom  - BBC Model B+ MMFS (PAGE=&E00)
 
-# User Port (TurboMMC)
+MAMMFS.rom   - Master MMFS (PAGE=&E00)
+```
+The standard version (MMFS for the Model B, EMMFS for the Electron and MAMMFS for the Master) can be programmed into an EPROM.
 
-The following User Port (TurboMMC) versions are created:
+The "SW" (Sideways RAM) versions must be run from sideways RAM as they use this as workspace.
 
-| Name | Machine | ROM/RAM | PAGE | User Port Type | Base Address |
-| - | - | - | - | - | - |
-| T/EMMFS   | Electron | ROM | &1900 | EUP | &FCB0 |
-| T/EMMFSDB | Electron | ROM+Debug  | &1900 | EUP | &FCB0 |
-| T/ESWMMFS | Electron | S/W RAM | &E00 | EUP  | &FCB0 |
-| T/ZEMMFS  | Electron | ROM & RAM | &E00 | EUP | &FCB0 |
-| T/MAMMFS  | Master | ROM | &E00 | Normal  | &FE60 |
-| T/MAMMFS2 | Master | ROM | &E00 | Modem hdr | &FE80 |
-| T/MAMMFS3 | Master | ROM | &E00 | Ethernet hdr | &FEA0 |
-| T/SWMMFS+ | Model B+ | ROM | &E00 | Normal | &FE60 |
-| T/MMFS    | Model B | ROM | &1900 | Normal | &FE60 | 
-| T/MMFS2   | Model B | ROM | &1900 | Other | &FE60 | 
-| T/MMFS3   | Model B | ROM | &1900 | Other | &FEA0 | 
-| T/MMFSDBG | Model B | ROM+Debug | &1900 | Normal | &FE60 |
-| T/SWMMFS | Model B | S/W RAM | &E00 | Normal | &FE60 |
-| T/ZMMFS  | Model B | ROM & RAM | &E00 | Normal | &FE60 |
+The "Z" versions and a hybrid that wraps the "SW" version with a boot loader. These should be programmed into ROM, and need an open sideways RAM slot to work. On power up (and Ctrl-Break) a boot loader copies the ROM into sideways RAM. 
 
-# Memory Mapped SPI versions
-
-The following Memory Mapped SPI versions are created:
-
-| Name | Machine | ROM/RAM | PAGE | Base Address |
-| - | - | - | - | - |
-| M/EMMFS   | Electron | ROM | &1900 | &FE18 |
-| M/EMMFSDB | Electron | ROM+Debug | &1900 | &FE18 |
-| M/ESWMMFS | Electron | S/W RAM | &E00 |  &FE18 |
-| M/ZEMMFS  | Electron | ROM & RAM | &E00 | &FE18 |
-| M/MAMMFS  | Master | ROM | &E00 | &FE18 |
-| M/SWMMFS+ | Model B+ | ROM | &E00 | &FE18 |
-| M/MMFS    | Model B | ROM | &1900 |  &FE18 | 
-| M/MMFSDBG | Model B | ROM+Debug | &1900 |  &FE18 |
-| M/SWMMFS  | Model B | S/W RAM | &E00 | &FE18 |
-| M/ZMMFS   | Model B | ROM & RAM | &E00 | &FE18 |
-
-Note: These versions should not be used on real hardware. They are for use in BeebEm only. Even then, you will probably struggle to get them to work! For more info, see [here](http://www.stardot.org.uk/forums/viewtopic.php?p=131428#p131428).
-
-# Electron Plus One Printer Port versions
-
-The following Electron Plus One Printer Port versions are created:
-
-| Name | Machine | ROM/RAM | PAGE | Base Address |
-| - | - | - | - | - |
-| E/EMMFS   | Electron | ROM | &1900 | &FC71/FC72 |
-| E/EMMFSDB | Electron | ROM + debug | &1900 | &FC71/FC72 |
-| E/ESWMMFS | Electron | S/W RAM | &E00 |  &FC71/FC72 |
-
-Note: The Electron printer port versions are currently experimental. Please report any issues here:
-- [Simple Electron MMC Interface](http://www.stardot.org.uk/forums/viewtopic.php?f=3&t=12737)
-
-# Beeb Printer Port versions
-
-The following Beeb Printer Port versions are created:
-
-| Name | Machine | ROM/RAM | PAGE | Base Address |
-| - | - | - | - | - |
-| P/MAMMFS  | Master | ROM | &E00 | &FE60 |
-| P/SWMMFS+ | Model B+ | ROM | &E00 | &FE60 |
-| P/MMFS    | Model B | ROM | &1900 | &FE60 | 
-| P/MMFSDBG | Model B | ROM+Debug | &1900 | &FE60 |
-| P/SWMMFS  | Model B | S/W RAM | &E00 | &FE60 |
-| P/ZMMFS  | Model B | ROM & RAM | &E00 | &FE60 |
-
-Note: The Beeb printer port versions are currently experimental. Please report any issues here:
-- [MMFS SD Card on the BBC B Printer Port?](https://stardot.org.uk/forums/viewtopic.php?f=3&t=17827)

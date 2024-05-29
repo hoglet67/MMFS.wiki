@@ -22,7 +22,7 @@ The second level of the folder structure has several entries, one per interface 
 * P  - Model B/Master Printer Port connected interface (see this [this thread](https://www.stardot.org.uk/forums/viewtopic.php?f=3&t=17827))
 * E  - Electron Plus One Printer Port connected interface (see this [this thread](https://www.stardot.org.uk/forums/viewtopic.php?f=3&t=12737)) 
 * M  - Memory Mapped SPI interface (&FE1C on the Model B and &FEDC on the Master). This version is for use in in emulators (b-em and beebem) and in BeebFPGA. 
-* G  - Electron Mega Games Console - under development with Dave Hitchens
+* G  - Electron Mega Games Cartridge - under development with Dave Hitchens
 
 Here we are using interface to cover both the type of SD card interface (e.g. turbo vs non-turbo) and how it's connected to your Acorn computer.
 

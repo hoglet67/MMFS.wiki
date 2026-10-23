@@ -21,6 +21,8 @@ The second level of the folder structure has several entries, one per interface 
 * T3 - Alternative User Port (&FEA0) - Turbo interface
 * P  - Model B/Master Printer Port connected interface (see this [this thread](https://www.stardot.org.uk/forums/viewtopic.php?f=3&t=17827))
 * E  - Electron Plus One Printer Port connected interface (see this [this thread](https://www.stardot.org.uk/forums/viewtopic.php?f=3&t=12737)) 
+* 1  - Pi1MHz Interfaces
+* S  - ElkSD and MasterSD Interfaces
 * M  - Memory Mapped SPI interface (&FE1C on the Model B and &FEDC on the Master). This version is for use in in emulators (b-em and beebem) and in BeebFPGA. 
 * G  - Electron Mega Games Cartridge - under development with Dave Hitchens
 
